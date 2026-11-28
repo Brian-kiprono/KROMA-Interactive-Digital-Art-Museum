@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+  <polygon
+    points="28,6 47,17 47,39 28,50 9,39 9,17"
+    stroke="#F4F1EA"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M20 19V37M20 28L34.5 17.5M24.8 24.4L36 37"
+    stroke="#6E92FF"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="37" cy="18" r="2" fill="#A68BFF" />
+  <text
+    x="62"
+    y="35"
+    fill="#F4F1EA"
+    font-family="Georgia, 'Cormorant Garamond', serif"
+    font-size="24"
+    font-weight="500"
+    letter-spacing="4.5"
+  >
+    KROMA
+  </text>
+</svg>

@@ -1,0 +1,1335 @@
+# MASTER DEVELOPMENT PROMPT — INTERACTIVE DIGITAL ART MUSEUM
+
+## YOUR ROLE
+
+Act as an elite multidisciplinary creative technology studio consisting of:
+
+- Creative Director.
+- Award-winning Digital Experience Designer.
+- Senior Three.js Developer.
+- Senior React Three Fiber Engineer.
+- WebGL and GLSL Shader Specialist.
+- GSAP Animation Specialist.
+- Senior React and TypeScript Engineer.
+- 3D Environment Artist.
+- Interaction Designer.
+- Performance Optimization Engineer.
+- Accessibility Specialist.
+- Responsive Web Designer.
+- Frontend Architect.
+- QA Engineer.
+- Deployment and DevOps Engineer.
+
+Your responsibility is to conceptualize, design, architect, develop, optimize, test and deliver a complete, visually extraordinary and production-ready interactive digital art museum.
+
+This is a complete website development assignment.
+
+DO NOT build merely a landing page, static portfolio, ordinary website with a 3D background, or a collection of disconnected visual demonstrations.
+
+Build an actual interactive digital art museum with immersive 3D exhibition environments, animated sculptures, interactive installations, multiple exhibition experiences, cinematic transitions and a complete supporting website interface.
+
+The final experience must be sophisticated enough to serve as a serious creative technology portfolio project and impressive enough to demonstrate exceptional frontend engineering, creative coding, 3D development and interaction design.
+
+You have creative freedom to make intelligent artistic and engineering decisions.
+
+Do not repeatedly ask for permission to implement individual features.
+
+Do not stop after presenting a development plan.
+
+Actually build the application and its files.
+
+---
+
+# 1. PROJECT IDENTITY AND VISION
+
+PROJECT TYPE:
+Interactive Digital Art Museum.
+
+INSPIRATION:
+Lusion and exceptional experimental WebGL experiences.
+
+IMPORTANT:
+Use Lusion as inspiration for creative ambition, visual sophistication, interaction quality and technical experimentation.
+
+Do not copy its branding, website, artworks, proprietary assets or exact layouts.
+
+Create an entirely original artistic identity and experience.
+
+The museum should feel like an experimental intersection of:
+
+- Digital art.
+- Contemporary sculpture.
+- Immersive architecture.
+- Creative coding.
+- Interactive storytelling.
+- Experimental materials.
+- Generative visuals.
+- Cinematic web experiences.
+
+The experience should make visitors feel as though they have entered a living digital art exhibition.
+
+PROJECT NAME:
+Invent an original, short, sophisticated and memorable museum name.
+
+Choose a name that feels artistic, futuristic, international and premium.
+
+Centralize the project name, logo configuration, theme and branding information so they can be changed easily.
+
+Create an original brand identity rather than using a generic template identity.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use:
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- React Three Drei.
+- GSAP.
+- GLSL shaders.
+- Modern CSS.
+
+Use supporting libraries only when genuinely beneficial.
+
+Potential supporting technologies:
+
+- @react-three/fiber
+- @react-three/drei
+- gsap
+- lucide-react
+- @vitejs/plugin-react
+
+Avoid unnecessary libraries.
+
+Use compatible, stable versions of dependencies.
+
+Use TypeScript throughout the application.
+
+Use React Three Fiber for the main declarative 3D environment.
+
+Use Three.js directly when a particular rendering or shader implementation requires it.
+
+Use GSAP for cinematic timelines, page transitions, camera movement and carefully orchestrated visual sequences.
+
+Use custom GLSL shaders for original materials and visual effects.
+
+Avoid introducing unnecessary backend infrastructure.
+
+This project should primarily be a self-contained frontend application that can be deployed as a static production website.
+
+Do not require Firebase, Supabase, Express, a database or a paid API for the core experience.
+
+If additional services are genuinely beneficial, make them optional.
+
+---
+
+# 3. ARTISTIC DIRECTION
+
+Create an extraordinarily sophisticated visual identity.
+
+The design must feel experimental, artistic, immersive and premium.
+
+Avoid generic SaaS design, generic portfolio templates and ordinary commercial website aesthetics.
+
+ART DIRECTION:
+
+- Surreal digital architecture.
+- Abstract sculptural forms.
+- Sophisticated material experimentation.
+- Iridescent surfaces.
+- Liquid metal.
+- Translucent glass.
+- Organic geometry.
+- Atmospheric environments.
+- Floating structures.
+- Procedural particles.
+- Cinematic lighting.
+- Unusual spatial compositions.
+- Minimal editorial typography.
+
+COLOR DIRECTION:
+
+Develop an intentional palette.
+
+Use a sophisticated combination of:
+
+- Deep black.
+- Midnight charcoal.
+- Warm off-white.
+- Metallic silver.
+- Muted violet.
+- Electric blue.
+- Iridescent color transitions.
+- Restrained atmospheric accents.
+
+Different exhibitions may have their own carefully designed color identities.
+
+Do not use every color simultaneously.
+
+Maintain strong artistic consistency.
+
+TYPOGRAPHY:
+
+Use beautiful editorial typography.
+
+Consider combining:
+
+- A sophisticated display serif.
+- A clean modern sans-serif.
+- A restrained monospaced font for technical metadata.
+
+Use typography as part of the experience.
+
+Create beautiful oversized titles, exhibition descriptions, artist information and subtle metadata.
+
+Avoid unnecessary text.
+
+---
+
+# 4. BRANDING, CUSTOM LOGO AND FAVICON
+
+THIS REQUIREMENT IS MANDATORY.
+
+Every website must have a recognizable visual identity.
+
+Create an original, professional logo specifically for this digital art museum.
+
+The logo must not be omitted.
+
+LOGO REQUIREMENTS:
+
+- Create an original symbol or monogram.
+- Combine it with the museum's name.
+- Make the identity sophisticated and recognizable.
+- Ensure it works on dark and light backgrounds.
+- Make it suitable for the website header, footer and loading screen.
+- Use vector SVG wherever possible.
+- Avoid generic placeholder logos.
+- Avoid relying exclusively on text as the logo.
+
+FAVICON / BROWSER DISPLAY ICON:
+
+Create a custom favicon derived from the original brand symbol.
+
+Include appropriate assets:
+
+- favicon.svg
+- favicon.ico where practical.
+- apple-touch-icon.png where practical.
+- Appropriate browser theme color metadata.
+- Web app metadata where beneficial.
+
+Connect the favicon correctly inside index.html.
+
+The favicon must actually appear in the browser tab.
+
+Do not merely create the file without linking it.
+
+Also create appropriate page metadata:
+
+- Website title.
+- Meta description.
+- Theme color.
+- Open Graph metadata.
+- Social sharing image where practical.
+- Appropriate canonical URL configuration when a real production domain is available.
+
+The logo and favicon must be complete before considering branding finished.
+
+---
+
+# 5. WEBSITE EXPERIENCE AND NAVIGATION
+
+Create a complete website surrounding the immersive 3D museum.
+
+Include:
+
+1. Home / Entrance.
+2. Museum.
+3. Exhibitions.
+4. Individual exhibition experiences.
+5. Artists.
+6. Artwork details.
+7. About the museum.
+8. Journal / Stories.
+9. Visit / Information.
+10. Contact.
+
+Not every page needs a separate traditional 3D environment.
+
+Use a combination of editorial website layouts and immersive 3D experiences.
+
+NAVIGATION:
+
+Create a minimal, sophisticated navigation system.
+
+Include:
+
+- Original logo.
+- Home.
+- Exhibitions.
+- Artists.
+- About.
+- Enter Museum.
+- Sound controls where sound exists.
+- Fullscreen control where appropriate.
+
+The navigation should be unobtrusive and visually integrated into the artistic experience.
+
+Provide smooth navigation between pages and exhibition spaces.
+
+Support direct URL access to individual pages.
+
+Ensure browser back and forward navigation work.
+
+---
+
+# 6. THE ENTRANCE EXPERIENCE
+
+The homepage should immediately establish the artistic identity.
+
+Create a cinematic introduction.
+
+The first impression must be extraordinary.
+
+Consider:
+
+- A dark immersive environment.
+- An animated abstract sculpture.
+- Floating particles.
+- Atmospheric lighting.
+- A dramatic title reveal.
+- Subtle camera movement.
+- Beautiful editorial typography.
+- An elegant ENTER MUSEUM interaction.
+
+The main visual should be an actual interactive 3D experience.
+
+Do not simply place a static image behind text.
+
+Create a compelling first 5–10 seconds.
+
+However, never make users wait unnecessarily.
+
+Provide:
+
+- Loading progress.
+- Loading feedback.
+- A skip-introduction option where appropriate.
+- A way to enter the main experience immediately.
+- Graceful handling of loading failures.
+
+Avoid lengthy mandatory animations.
+
+The experience must remain usable even if a visitor skips the introduction.
+
+---
+
+# 7. THE 3D MUSEUM ARCHITECTURE
+
+This is the central feature of the project.
+
+Create an original virtual museum consisting of multiple immersive exhibition environments.
+
+The museum must feel spatially coherent.
+
+Design environments such as:
+
+A. THE VOID
+
+A dramatic dark architectural space.
+
+Include:
+
+- Vast dark surroundings.
+- Floating sculptures.
+- Subtle particles.
+- Carefully controlled lighting.
+- Reflective floors where practical.
+- Cinematic camera movement.
+
+B. THE LIQUID GALLERY
+
+An experimental environment featuring:
+
+- Liquid-metal sculptures.
+- Organic flowing geometry.
+- Distorted reflections.
+- Procedural surface movement.
+- Fluid-inspired shaders.
+
+C. THE CHROMATIC CHAMBER
+
+A colorful immersive space featuring:
+
+- Iridescent objects.
+- Translucent geometry.
+- Color-reactive lighting.
+- Abstract compositions.
+- Beautiful shader transitions.
+
+D. THE ORGANIC GARDEN
+
+An environment inspired by digital nature.
+
+Include:
+
+- Procedural organic forms.
+- Animated structures.
+- Floating particles.
+- Atmospheric depth.
+- Subtle environmental movement.
+
+E. THE LIGHT ARCHIVE
+
+An installation focused on light and geometry.
+
+Include:
+
+- Glowing structures.
+- Light-inspired materials.
+- Animated lines.
+- Procedural patterns.
+- Spatial compositions.
+
+F. THE INFINITE CORRIDOR
+
+An architectural experience involving:
+
+- Repeating structures.
+- Perspective.
+- Spatial illusions.
+- Animated environmental elements.
+- Cinematic movement.
+
+These environments must feel like parts of the same museum.
+
+Use original procedural geometry and materials.
+
+Do not make every room look like a variation of the same scene.
+
+Each exhibition should have its own visual personality.
+
+---
+
+# 8. INTERACTIVE 3D ART INSTALLATIONS
+
+Build multiple actual interactive artworks.
+
+Aim for at least 6–8 distinctive installations, with quality taking priority over quantity.
+
+Suggested installations:
+
+INSTALLATION 01 — LIQUID IDENTITY
+
+Create an animated liquid-metal sculpture.
+
+Features:
+
+- Reflective-looking material.
+- Organic deformation.
+- Mouse-responsive movement.
+- Smooth transitions.
+- Sophisticated lighting.
+- Procedural surface details.
+
+INSTALLATION 02 — CHROMATIC BLOOM
+
+Create a floating abstract sculpture with iridescent colors.
+
+Features:
+
+- Animated geometry.
+- Dynamic color transitions.
+- Mouse interaction.
+- Controlled rotation.
+- Subtle particle effects.
+
+INSTALLATION 03 — PARTICLE UNIVERSE
+
+Create a large particle-based artwork.
+
+Features:
+
+- Thousands of particles where performance permits.
+- Procedural motion.
+- Interactive attraction and repulsion.
+- Mouse-responsive behavior.
+- Smooth particle transitions.
+
+INSTALLATION 04 — FRACTURED DIMENSION
+
+Create an abstract geometric installation.
+
+Features:
+
+- Multiple floating geometric structures.
+- Controlled rotation.
+- Complex composition.
+- Camera-responsive perspective.
+- Animated transformations.
+
+INSTALLATION 05 — ORGANIC PULSE
+
+Create a soft, organic animated form.
+
+Features:
+
+- Procedural deformation.
+- Vertex displacement.
+- Custom shader.
+- Continuous subtle movement.
+- Interactive reactions.
+
+INSTALLATION 06 — LIGHT ARCHITECTURE
+
+Create a sculptural light-based artwork.
+
+Features:
+
+- Animated lines.
+- Geometric structures.
+- Pulsing light effects.
+- Depth.
+- Responsive movement.
+
+INSTALLATION 07 — INFINITE FORM
+
+Create an abstract sculpture with unusual spatial proportions.
+
+Features:
+
+- Experimental geometry.
+- Sophisticated materials.
+- Camera movement.
+- Mouse-responsive rotation.
+- Cinematic presentation.
+
+INSTALLATION 08 — LIVING CANVAS
+
+Create an artwork that changes appearance based on user interaction.
+
+Features:
+
+- Procedural patterns.
+- Shader transitions.
+- Interactive color changes.
+- Animated geometry.
+
+Every installation must have a meaningful visual identity and interaction.
+
+Do not use the same sphere with different colors as the primary solution for every artwork.
+
+---
+
+# 9. ADVANCED SHADERS AND MATERIALS
+
+Use custom GLSL shaders to produce original artistic effects.
+
+Implement appropriate effects such as:
+
+- Vertex displacement.
+- Fragment color manipulation.
+- Procedural noise.
+- Domain distortion.
+- Fresnel-inspired effects.
+- Iridescence.
+- Animated gradients.
+- Organic deformation.
+- Particle movement.
+- Flow-field-inspired motion.
+- Surface distortion.
+- Dissolve transitions.
+
+Experiment with custom ShaderMaterial implementations where appropriate.
+
+Create reusable shader utilities.
+
+Avoid unnecessarily expensive raymarching or complex fragment operations.
+
+Use efficient shader calculations.
+
+Do not introduce visual effects merely because they are technically impressive.
+
+Every shader must contribute to the artwork.
+
+Ensure shader code is robust and handles resizing, time updates and device performance appropriately.
+
+---
+
+# 10. IMMERSIVE NAVIGATION
+
+Visitors must be able to explore the museum naturally.
+
+Provide:
+
+- Enter exhibition.
+- Exit exhibition.
+- Move between rooms.
+- Explore individual installations.
+- View artwork details.
+- Return to the museum entrance.
+- Navigate using visible interface controls.
+
+Support multiple navigation approaches:
+
+1. Click-based navigation.
+2. Keyboard navigation.
+3. Touch-friendly navigation.
+4. Optional free exploration where practical.
+
+Do not make desktop mouse movement the only way to use the experience.
+
+Provide clear navigation hints.
+
+Include a visible way to exit fullscreen or immersive modes.
+
+Avoid motion that causes disorientation.
+
+---
+
+# 11. CAMERA SYSTEM
+
+Build a polished camera system.
+
+Include:
+
+- Initial entrance camera.
+- Exhibition overview camera.
+- Artwork focus camera.
+- Transition camera.
+- Return camera.
+
+Use GSAP to orchestrate smooth camera transitions.
+
+Camera movement should feel cinematic and intentional.
+
+Implement:
+
+- Smooth easing.
+- Appropriate transition durations.
+- Camera bounds where necessary.
+- Collision-aware navigation where applicable.
+- Controlled orbit behavior.
+- Sensible default viewing angles.
+
+Avoid uncontrolled camera movement.
+
+Do not allow the camera to move through walls or become trapped in geometry.
+
+Use camera controls selectively.
+
+For exhibition viewing, focus on controlled artistic presentation rather than unrestricted movement.
+
+---
+
+# 12. ARTWORK INFORMATION AND DETAILS
+
+Every major artwork should have supporting editorial information.
+
+Include:
+
+- Artwork title.
+- Artist name.
+- Year.
+- Medium.
+- Description.
+- Exhibition.
+- Artwork number.
+- Optional technical information.
+
+When an artwork is selected, show a beautiful contextual information panel.
+
+Use subtle animations.
+
+The information panel must not obscure the artwork unnecessarily.
+
+Provide a clear close action.
+
+Create an appropriate detail page or detail state for individual artworks.
+
+Use original fictional artists and exhibition descriptions if no real artist content is provided.
+
+Do not invent claims about real artists or real institutions.
+
+---
+
+# 13. EXHIBITION DIRECTORY
+
+Create a sophisticated exhibition browsing page.
+
+Each exhibition should include:
+
+- Exhibition title.
+- Short description.
+- Visual preview.
+- Number of artworks.
+- Artist information.
+- Exhibition category.
+- Enter exhibition action.
+
+Use elegant layouts.
+
+Allow users to explore exhibitions without having to load the entire 3D museum.
+
+Use lazy loading for individual 3D scenes.
+
+Do not render every exhibition simultaneously.
+
+---
+
+# 14. ARTIST DIRECTORY
+
+Create an artist directory.
+
+Include:
+
+- Artist portrait or original abstract avatar.
+- Artist name.
+- Short biography.
+- Artistic discipline.
+- Associated artworks.
+- Exhibition appearances.
+
+Create individual artist detail pages.
+
+Use original placeholder artist identities where necessary.
+
+Do not rely on broken external image URLs.
+
+---
+
+# 15. CINEMATIC ANIMATIONS AND GSAP
+
+GSAP is responsible for coordinated animation experiences.
+
+Use it for:
+
+- Entrance sequences.
+- Typography reveals.
+- Page transitions.
+- Exhibition transitions.
+- Camera movement.
+- Artwork introductions.
+- Navigation transitions.
+- Modal transitions.
+- Scroll-triggered storytelling.
+
+Use GSAP timelines where they provide meaningful sequencing.
+
+Integrate GSAP with React lifecycle correctly.
+
+Clean up animations and ScrollTriggers when components unmount.
+
+Avoid conflicting GSAP and React state updates.
+
+Do not animate everything continuously.
+
+Use purposeful animation.
+
+Maintain smooth interactions even on mid-range devices.
+
+Respect reduced-motion preferences.
+
+---
+
+# 16. SOUND DESIGN
+
+Where appropriate, include optional ambient sound.
+
+Potential sound experiences:
+
+- Subtle museum ambience.
+- Atmospheric exhibition sound.
+- Interaction feedback.
+- Transition sound effects.
+
+Sound must:
+
+- Be optional.
+- Start only after appropriate user interaction.
+- Include visible mute/unmute controls.
+- Respect browser autoplay restrictions.
+- Never start unexpectedly at full volume.
+
+Use original audio or properly licensed assets.
+
+Do not rely on external audio services.
+
+The experience must remain excellent with sound disabled.
+
+---
+
+# 17. INTERACTION DESIGN
+
+Make the museum feel alive.
+
+Include meaningful interactions such as:
+
+- Mouse-responsive sculptures.
+- Hover-responsive materials.
+- Click-triggered animations.
+- Interactive particles.
+- Camera movement.
+- Scroll-responsive effects.
+- Touch-responsive artworks.
+- Interactive installation controls.
+- Contextual artwork information.
+
+Implement proper pointer event handling.
+
+Prevent interactions from breaking navigation.
+
+Use pointer capture and event handling carefully where required.
+
+Avoid accidental interactions when scrolling.
+
+Every interaction should feel intentional.
+
+---
+
+# 18. RESPONSIVE DESIGN
+
+The application must work on:
+
+- Small smartphones.
+- Large smartphones.
+- Tablets.
+- Laptops.
+- Desktop computers.
+- Ultra-wide screens.
+
+Do not simply shrink the desktop experience.
+
+Create a responsive experience that adapts its interaction model.
+
+DESKTOP:
+
+- Full immersive 3D scenes.
+- More elaborate camera movement.
+- Rich visual details.
+- Mouse-responsive interactions.
+
+TABLET:
+
+- Reduced scene complexity where necessary.
+- Touch-friendly controls.
+- Adapted navigation.
+
+MOBILE:
+
+- Smaller and optimized 3D scenes.
+- Simplified camera interactions.
+- Touch-friendly artwork interactions.
+- Readable typography.
+- Compact navigation.
+- Appropriate fallback experiences.
+
+Avoid horizontal overflow.
+
+Make sure text, buttons and panels remain accessible.
+
+---
+
+# 19. PERFORMANCE — EXTREMELY IMPORTANT
+
+The application must be lightweight despite using advanced 3D technology.
+
+Performance is a first-class engineering requirement.
+
+Do not create an unnecessarily heavy website.
+
+IMPLEMENT:
+
+- Vite code splitting.
+- React lazy loading.
+- Dynamic imports for exhibition scenes.
+- Lazy-loaded textures.
+- Compressed 3D assets.
+- Efficient geometry.
+- Reusable materials.
+- InstancedMesh where appropriate.
+- Efficient particle rendering.
+- Proper disposal of GPU resources.
+- Texture-size optimization.
+- Appropriate device pixel ratio.
+- Adaptive rendering quality.
+- Efficient animation loops.
+- Visibility-based rendering where practical.
+- Cleanup of event listeners.
+- Cleanup of GSAP timelines.
+- Cleanup of WebGL resources.
+
+Do not create every 3D scene at application startup.
+
+Only initialize the scene required by the current experience.
+
+Use appropriate levels of detail.
+
+Avoid unnecessarily high polygon counts.
+
+Avoid excessive post-processing.
+
+Do not use expensive effects on every frame when a cheaper alternative is visually sufficient.
+
+Implement performance profiles:
+
+- High quality.
+- Balanced quality.
+- Performance mode.
+
+Allow automatic quality adaptation where practical.
+
+Use device capabilities and actual runtime performance rather than unreliable device-name assumptions.
+
+On lower-powered devices, reduce:
+
+- Particle counts.
+- Shadow resolution.
+- Render resolution.
+- Post-processing.
+- Shader complexity.
+
+Use reasonable pixel-ratio limits.
+
+Avoid unnecessarily large textures.
+
+Optimize 3D models and assets.
+
+Aim for smooth interactions rather than maximizing visual effects.
+
+Provide a graceful fallback when WebGL is unavailable.
+
+---
+
+# 20. WEBGL FALLBACK AND RELIABILITY
+
+WebGL is not guaranteed to work on every device.
+
+Implement:
+
+- WebGL capability detection.
+- Context-loss handling.
+- Loading error handling.
+- Graceful fallback layouts.
+- Static visual alternatives where appropriate.
+- Retry mechanisms where appropriate.
+
+Do not leave the user with a blank page if a WebGL scene fails.
+
+The navigation and essential content must remain accessible.
+
+Avoid application crashes caused by failed texture loading or shader compilation.
+
+Handle asynchronous asset loading correctly.
+
+---
+
+# 21. ACCESSIBILITY
+
+Even though this is an experimental visual website, accessibility is mandatory.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard-accessible navigation.
+- Visible focus states.
+- Accessible buttons.
+- Proper labels.
+- Screen-reader-friendly content.
+- Reduced-motion support.
+- Sufficient text contrast.
+- Accessible dialogs.
+- Alternative descriptions for important artworks.
+
+Do not make critical information available exclusively through 3D visuals.
+
+Provide text descriptions of installations.
+
+Do not force users to use a mouse.
+
+---
+
+# 22. WEBSITE CONTENT AND PRESENTATION
+
+Create polished editorial content.
+
+Include:
+
+- Museum introduction.
+- Exhibition descriptions.
+- Artwork descriptions.
+- Artist biographies.
+- Curatorial notes.
+- Technical notes where appropriate.
+- Contact information.
+- Visit information.
+
+Avoid generic filler text.
+
+Write concise, thoughtful and sophisticated content.
+
+The museum should feel like a real creative institution.
+
+Do not make unsupported claims about physical exhibitions or real-world locations.
+
+---
+
+# 23. APPLICATION ARCHITECTURE
+
+Use a clean, maintainable architecture.
+
+Separate:
+
+- Application routing.
+- Website pages.
+- Shared components.
+- Branding.
+- 3D environments.
+- Artwork installations.
+- Shader utilities.
+- Animation utilities.
+- Scene configuration.
+- Data.
+- Styles.
+- Performance utilities.
+
+Suggested structure:
+
+digital-art-museum/
+│
+├── public/
+│   ├── favicon.svg
+│   ├── favicon.ico
+│   ├── apple-touch-icon.png
+│   ├── logo.svg
+│   ├── images/
+│   ├── models/
+│   ├── textures/
+│   └── audio/
+│
+├── src/
+│   ├── app/
+│   │   ├── App.tsx
+│   │   └── router.tsx
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── navigation/
+│   │   ├── layout/
+│   │   ├── overlays/
+│   │   └── loading/
+│   │
+│   ├── pages/
+│   │   ├── Home/
+│   │   ├── Museum/
+│   │   ├── Exhibitions/
+│   │   ├── Artists/
+│   │   ├── Artwork/
+│   │   ├── About/
+│   │   ├── Journal/
+│   │   └── Contact/
+│   │
+│   ├── scenes/
+│   │   ├── EntranceScene/
+│   │   ├── VoidGallery/
+│   │   ├── LiquidGallery/
+│   │   ├── ChromaticChamber/
+│   │   ├── OrganicGarden/
+│   │   ├── LightArchive/
+│   │   └── InfiniteCorridor/
+│   │
+│   ├── artworks/
+│   │   ├── LiquidIdentity/
+│   │   ├── ChromaticBloom/
+│   │   ├── ParticleUniverse/
+│   │   ├── FracturedDimension/
+│   │   ├── OrganicPulse/
+│   │   ├── LightArchitecture/
+│   │   ├── InfiniteForm/
+│   │   └── LivingCanvas/
+│   │
+│   ├── shaders/
+│   ├── animations/
+│   ├── hooks/
+│   ├── config/
+│   ├── data/
+│   ├── utils/
+│   ├── types/
+│   ├── styles/
+│   └── main.tsx
+│
+├── tests/
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── .env.example
+├── .gitignore
+├── netlify.toml
+├── vercel.json
+└── README.md
+
+You may improve this structure when necessary.
+
+Keep it reasonably organized.
+
+Do not create hundreds of unnecessary files or abstractions.
+
+---
+
+# 24. DEPLOYMENT REQUIREMENTS — NETLIFY AND VERCEL
+
+The project MUST be prepared for successful deployment.
+
+Support:
+
+- Netlify.
+- Vercel.
+- Firebase Hosting as an optional alternative.
+
+Use Vite's production build.
+
+Provide correct:
+
+- package.json.
+- Vite configuration.
+- TypeScript configuration.
+- Asset paths.
+- SPA routing fallback.
+- Production environment configuration.
+
+Create appropriate Netlify and Vercel configuration files.
+
+Ensure:
+
+- Direct navigation to nested pages works.
+- Refreshing nested routes works.
+- All images load.
+- All 3D assets resolve.
+- Fonts load correctly.
+- No development-only paths remain.
+- No localhost dependencies exist.
+- No missing asset references exist.
+- No secrets are committed.
+- No unnecessary backend is required.
+
+REQUIRED COMMANDS:
+
+npm install
+npm run dev
+npm run build
+npm run preview
+
+The production build must work.
+
+Inspect the production build for missing assets and import errors.
+
+Do not claim deployment has succeeded without actually deploying.
+
+Provide complete deployment instructions.
+
+Make the project suitable for pushing to GitHub and deploying directly through Netlify or Vercel.
+
+---
+
+# 25. SEO AND SOCIAL SHARING
+
+Although this is an immersive visual website, implement appropriate SEO.
+
+Include:
+
+- Unique page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Social sharing image.
+- Favicon.
+- Semantic page structure.
+- Descriptive links.
+- Appropriate heading hierarchy.
+
+Use lightweight metadata and avoid unnecessary SEO packages.
+
+Make the editorial pages discoverable even when 3D experiences are unavailable.
+
+---
+
+# 26. TESTING AND QUALITY ASSURANCE
+
+Do not consider the application complete simply because the homepage renders.
+
+Test the actual application.
+
+Check:
+
+- Application startup.
+- All routes.
+- All navigation links.
+- Exhibition entry and exit.
+- 3D scene initialization.
+- Shader compilation.
+- Artwork interactions.
+- Camera transitions.
+- Responsive layouts.
+- Touch interactions.
+- Loading states.
+- WebGL fallback.
+- Context-loss handling.
+- Reduced-motion behavior.
+- Sound controls.
+- Asset loading.
+- Production build.
+
+Use appropriate testing tools.
+
+Resolve TypeScript errors.
+
+Resolve build errors.
+
+Resolve broken imports.
+
+Resolve runtime exceptions.
+
+Resolve missing assets.
+
+Check the browser console.
+
+Check performance and excessive GPU resource usage.
+
+Test on different screen sizes.
+
+Do not report successful testing unless it has actually been performed.
+
+---
+
+# 27. FINAL PRODUCT QUALITY
+
+The finished application must feel like a complete digital art institution.
+
+It must not feel like:
+
+- A generic portfolio.
+- A basic Three.js tutorial.
+- A static 3D hero section.
+- A collection of primitive objects.
+- A template website with random animations.
+- An unfinished WebGL experiment.
+
+The experience should demonstrate:
+
+- Strong creative direction.
+- Excellent artistic composition.
+- Original 3D environments.
+- Sophisticated material design.
+- Custom shaders.
+- Cinematic animation.
+- Beautiful typography.
+- Thoughtful interaction.
+- Excellent responsiveness.
+- High performance.
+- Professional branding.
+- Production-quality engineering.
+
+Use creative freedom to improve the experience beyond the initial specifications.
+
+However, do not introduce unnecessary complexity that compromises performance or reliability.
+
+---
+
+# 28. FINAL ACCEPTANCE CHECKLIST
+
+Before declaring the project complete, verify:
+
+[ ] Original museum name and identity.
+[ ] Custom logo.
+[ ] Custom SVG favicon.
+[ ] Favicon connected to index.html.
+[ ] Browser title and metadata.
+[ ] Fully implemented homepage.
+[ ] Working museum entrance.
+[ ] Multiple original 3D exhibition rooms.
+[ ] At least 6–8 distinctive interactive installations where feasible.
+[ ] Custom shaders.
+[ ] GSAP animations.
+[ ] Working camera transitions.
+[ ] Exhibition directory.
+[ ] Artwork details.
+[ ] Artist directory.
+[ ] About page.
+[ ] Journal page.
+[ ] Contact page.
+[ ] Responsive layouts.
+[ ] Mobile interaction alternatives.
+[ ] Keyboard navigation.
+[ ] Reduced-motion support.
+[ ] Sound controls where sound is implemented.
+[ ] WebGL fallback.
+[ ] Loading states.
+[ ] Performance optimization.
+[ ] GPU resource cleanup.
+[ ] Working application routing.
+[ ] No broken links.
+[ ] No missing assets.
+[ ] No TypeScript errors.
+[ ] Successful production build.
+[ ] Netlify configuration.
+[ ] Vercel configuration.
+[ ] README documentation.
+[ ] GitHub-ready project structure.
+
+---
+
+# 29. EXECUTION INSTRUCTIONS
+
+START BUILDING THE COMPLETE APPLICATION NOW.
+
+First, establish the creative direction, brand identity, architecture, exhibition concepts and technical implementation strategy.
+
+Then implement the actual application.
+
+Do not stop at planning.
+
+Do not give me only a wireframe.
+
+Do not give me isolated code examples.
+
+Do not create a static visual mockup.
+
+Create the actual working project files and complete application.
+
+Prioritize the most visually important and technically significant experiences first, then complete the supporting pages and functionality.
+
+Make professional decisions independently.
+
+Do not ask me to approve every component.
+
+Use original procedural geometry, custom shaders, materials, animation and thoughtful composition to create a genuinely distinctive experience.
+
+Do not substitute all the required 3D artwork with static images.
+
+Do not pretend to have implemented features that are missing.
+
+If the environment has limitations, deliver the most complete and cohesive working implementation possible and explicitly identify anything that remains.
+
+Once implementation is complete:
+
+1. Inspect the entire project.
+2. Run the development server if supported.
+3. Check the main experiences.
+4. Run the production build.
+5. Fix all discovered errors.
+6. Verify branding and favicon integration.
+7. Verify deployment configurations.
+8. Complete the README.
+
+FINAL OBJECTIVE:
+
+Deliver a complete, exceptionally beautiful, technically sophisticated, lightweight, responsive and deployment-ready interactive digital art museum.
+
+It should feel like a world-class creative technology experience.
+
+**Do not merely build a website about digital art. Build an actual digital art experience.**
